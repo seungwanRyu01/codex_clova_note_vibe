@@ -1,0 +1,42 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local dependency installs
+.venv/
+venv/
+env/
+ENV/
+
+# Build and packaging outputs
+build/
+dist/
+*.egg-info/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Local STT samples and generated transcripts
+web_data/
+test_file/
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.webm
+*.flac
+*.ogg
+*.srt
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
